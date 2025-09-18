@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --bg: #ffffff;
+  --fg: #0f172a;
+  --card:#ffffff;
+  --border:#e2e8f0;
+  --primary:#2563eb;
+  --primary-contrast:#ffffff;
+}
+.dark{
+  --bg:#0b1220;
+  --fg:#e5e7eb;
+  --card:#0f172a;
+  --border:#1f2937;
+  --primary:#60a5fa;
+  --primary-contrast:#0b1220;
+}
+
+@layer base{
+  *{ @apply box-border; }
+  html, body, #root{ @apply h-full; }
+  body{ @apply bg-[var(--bg)] text-[var(--fg)] m-0 font-sans; }
+  :focus-visible{ outline: 3px solid var(--primary); outline-offset: 3px; border-radius: 10px; }
+}
+
+@keyframes shimmer { 0%{background-position:-200% 0;} 100%{background-position:200% 0;} }

@@ -1,0 +1,8 @@
+.btn{ display:inline-flex; align-items:center; justify-content:center; gap:8px; cursor:pointer; height:36px; padding:0 14px; border-radius:10px; border:1px solid transparent; transition: transform .15s, opacity .15s, background .15s, color .15s; }
+.btn:disabled{ opacity:.6; cursor:not-allowed; }
+.solid{ background: var(--primary); color: var(--primary-contrast); }
+.solid:hover{ filter: brightness(1.05); }
+.outline{ background: transparent; border-color: var(--border); color: var(--fg); }
+.outline:hover{ background: color-mix(in oklab, var(--primary), transparent 88%); }
+.ghost{ background: transparent; color: var(--fg); }
+.ghost:hover{ background: color-mix(in oklab, var(--fg), transparent 92%); }

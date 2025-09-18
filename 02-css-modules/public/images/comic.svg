@@ -1,0 +1,8 @@
+<svg viewBox="0 0 224 224" xmlns="http://www.w3.org/2000/svg">
+<title>Quadrinho Edição #1</title>
+<rect x="1" y="1" width="222" height="222" rx="16" fill="currentColor" opacity="0.06"/>
+<rect x="56" y="36" width="112" height="152" fill="none" stroke="currentColor" stroke-width="2"/>
+<line x1="56" y1="76" x2="168" y2="76" fill="none" stroke="currentColor" stroke-width="2"/>
+<line x1="56" y1="116" x2="168" y2="116" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="112" y="64" text-anchor="middle" font-family="monospace" font-size="18">#1</text>
+</svg>
